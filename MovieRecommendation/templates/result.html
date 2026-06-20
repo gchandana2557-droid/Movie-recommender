@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Netflix Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">🎬 Movie Recommendation </div>
+</div>
+
+<h2>Hello {{ name }} 👋</h2>
+<h3>Recommended Movies</h3>
+
+{% if movies %}
+
+    {% for movie in movies %}
+        <div class="movie-card">
+            <h3>🎬 {{ movie[0] }}</h3>
+            <p>⭐ Rating: {{ movie[1] }}</p>
+        </div>
+    {% endfor %}
+
+{% else %}
+
+    <h3>No movies found matching your preferences.</h3>
+
+{% endif %}
+
+<br>
+
+<a href="/">🔄 Start Over</a>
+
+</body>
+</html>

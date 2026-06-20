@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🎬 Movie Recommendation </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">🎬 Movie Recommendation </div>
+</div>
+
+<div class="container">
+    <h2>Welcome</h2>
+
+    <form action="/language" method="post">
+        <input type="text" name="name" placeholder="Enter Your Name" required>
+        <button type="submit">Next</button>
+    </form>
+</div>
+
+</body>
+</html>

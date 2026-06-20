@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Netflix Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">🎬 Movie Recommendation </div>
+</div>
+
+<div class="container">
+    <h2>Choose Rating Range</h2>
+
+    <form action="/result" method="post">
+
+        <input type="number"
+               name="min_rating"
+               placeholder="Minimum Rating"
+               min="0"
+               max="10"
+               step="0.1"
+               required>
+
+        <input type="number"
+               name="max_rating"
+               placeholder="Maximum Rating"
+               min="0"
+               max="10"
+               step="0.1"
+               required>
+
+        <button type="submit">Show Recommendations</button>
+
+    </form>
+</div>
+
+</body>
+</html>
